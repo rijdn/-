@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SANG-FROID ARCHIVE</title>
+    <style>
+        /* Базовые настройки и шрифты */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Courier New', Courier, monospace; /* Сырой газетный/архивный шрифт */
+        }
+
+        body {
+            background-color: #0d0d0d;
+            color: #e1e1e1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Шапка */
+        header {
+            margin-top: 30px;
+            margin-bottom: 50px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 3rem;
+            letter-spacing: 8px;
+            text-transform: uppercase;
+            color: #ffffff;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+        }
+
+        .subtitle {
+            font-size: 0.8rem;
+            color: #666;
+            margin-top: 5px;
+            letter-spacing: 3px;
+        }
+
+        /* Карточка товара */
+        .product-card {
+            background-color: #121212;
+            border: 1px solid #222;
+            max-width: 450px;
+            width: 100%;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+        }
+
+        .product-image {
+            width: 100%;
+            height: auto;
+            border: 1px solid #1a1a1a;
+            filter: grayscale(80%) contrast(120%); /* Эффект старого фото */
+            transition: filter 0.3s ease;
+        }
+
+        .product-image:hover {
+            filter: grayscale(0%) contrast(100%);
+        }
+
+        .badge {
+            align-self: flex-start;
+            background-color: #aa0000;
+            color: #fff;
+            font-size: 0.7rem;
+            padding: 3px 8px;
+            margin-top: 15px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .product-title {
+            font-size: 1.4rem;
+            margin: 15px 0 5px 0;
+            letter-spacing: 2px;
+            width: 100%;
+            text-align: left;
+        }
+
+        .product-price {
+            font-size: 1.2rem;
+            color: #888;
+            width: 100%;
+            text-align: left;
+            margin-bottom: 15px;
+        }
+
+        .details {
+            font-size: 0.8rem;
+            color: #aaa;
+            line-height: 1.6;
+            width: 100%;
+            border-top: 1px border-bottom: 1px;
+            border-color: #222;
+            border-style: solid;
+            padding: 15px 0;
+            margin-bottom: 20px;
+        }
+
+        /* Кнопка покупки */
+        .buy-btn {
+            width: 100%;
+            padding: 15px;
+            background-color: #ffffff;
+            color: #000000;
+            border: none;
+            font-weight: bold;
+            font-size: 1rem;
+            letter-spacing: 2px;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: all 0.2s ease;
+        }
+
+        .buy-btn:hover {
+            background-color: #888888;
+            color: #ffffff;
+        }
+
+        /* Подвал */
+        footer {
+            margin-top: auto;
+            padding: 40px 0 20px 0;
+            font-size: 0.7rem;
+            color: #444;
+            letter-spacing: 2px;
+        }
+
+        a {
+            color: #fff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>SANG-FROID</h1>
+        <p class="subtitle">ARCHIVE DROP // 2026</p>
+    </header>
+
+    <main class="product-card">
+        <!-- Замени src на ссылку на свое фото кофты -->
+        <img src="https://via.placeholder.com/600x700/1a1a1a/ffffff?text=SANG-FROID+CREWNECK" alt="Sang-Frois Crewneck" class="product-image">
+        
+        <span class="badge">LIMITED (1 OF 3)</span>
+        
+        <h2 class="product-title">DISTRESSED CREWNECK "SF"</h2>
+        <div class="product-price">3,990 RUB</div>
+
+        <div class="details">
+            • Heavy Jersey Cotton (450 GSM)<br>
+            • Manual Distress & Raw Edge Seams<br>
+            • Screenprinted "SF Sun" Logo<br>
+            • Oversize Fit / Dropped Shoulders<br>
+            • Made in Underground
+        </div>
+
+        <!-- Ссылка на ТГ или личку для покупки -->
+        <a href="https://t.me/your_telegram_username" target="_blank" style="width: 100%;">
+            <button class="buy-btn">BUY VIA TELEGRAM</button>
+        </a>
+    </main>
+
+    <footer>
+        <p>© 2026 SANG-FROID. NO RIGHTS RESERVED. FLEX RESPONSIBLY.</p>
+    </footer>
+
+</body>
+</html>
